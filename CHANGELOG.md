@@ -7,6 +7,14 @@ All notable changes to this project will be documented in this file. It uses the
   [Semantic Versioning]: https://semver.org/spec/v2.0.0.html
     "Semantic Versioning 2.0.0"
 
+## [v0.2.3] — 2026-11-08
+
+### ⬆️ Dependency Updates
+
+*   Upgraded github.com/theory/jsonpath to v0.12.3.
+
+  [v0.2.3]: https://github.com/theory/jsontree/compare/v0.2.2...v0.2.3
+
 ## [v0.2.2] — 2026-10-10
 
 ### ⬆️ Dependency Updates

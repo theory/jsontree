@@ -26,7 +26,7 @@ brew-lint-depends:
 
 .PHONY: debian-lint-depends # Install linting tools on Debian
 debian-lint-depends:
-	curl -sSfL https://golangci-lint.run/install.sh | sudo sh -s -- -b /usr/bin v2.14.0
+	curl -sSfL https://golangci-lint.run/install.sh | sudo sh -s -- -b /usr/bin v2.15.0
 
 ## .git/hooks/pre-commit: Install the pre-commit hook
 .git/hooks/pre-commit:
