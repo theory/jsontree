@@ -1,7 +1,7 @@
 RFC 9535 JSONPath Tree Queries in Go
 ====================================
 
-[![⚖️ MIT]][mit] [![📚 Docs]][docs] [![🗃️ Report Card]][card] [![🛠️ Build Status]][ci] [![📊 Coverage]][cov]
+[![⚖️ MIT]][mit] [![📚 Docs]][docs] [![🛠️ Build Status]][ci] [![📊 Coverage]][cov] [![❤️ No LLM]][llm]
 
 The jsontree package provides [RFC 9535 JSONPath] tree selection in Go.
 
@@ -92,8 +92,15 @@ Selects ([playground][play2]):
 ]
 ```
 
-JSONTree merges these two queries into a single query that returns the
-appropriate subset of the original JSON object([playground][play3]):
+For these two queries:
+
+``` jsonpath
+$..author
+$..price
+```
+
+JSONTree merges them into a single query that returns the appropriate subset
+of the original JSON object([playground][play3]):
 
 ``` json
 {
@@ -258,11 +265,11 @@ search. To index a subset of the fields or branches, one would:
 
 ## How it Works
 
-The jsontree package merges any number of [jsonpath] package queries into a
-single tree query, and relies on the [jsonpath] package's [Selector]s for
-execution. But while JSONPath expresses a *sequence* of path segments, where
-one segment leads to the next, JSONTree compiles them into a *tree*, where one
-segment leads to any number of segment branches. This allows multiple JSONPath
+The jsontree package merges any number of JSONPath queries into a single tree
+query, and relies on the [jsonpath] package's [Selector]s for execution. But
+while JSONPath expresses a *sequence* of path segments, where one segment
+leads to the next, JSONTree compiles them into a *tree*, where one segment
+leads to any number of segment branches. This allows multiple JSONPath
 expressions to be combined into a single query that selects multiple parts of
 a structured JSON value and preserves that subset of its structure.
 
@@ -505,10 +512,6 @@ Copyright © 2024-2026 David E. Wheeler
   [mit]: https://opensource.org/license/MIT "⚖️ MIT License"
   [📚 Docs]: https://godoc.org/github.com/theory/jsontree?status.svg "📚 Documentation"
   [docs]: https://pkg.go.dev/github.com/theory/jsontree "📄 Documentation"
-  [🗃️ Report Card]: https://goreportcard.com/badge/github.com/theory/jsontree
-    "🗃️ Report Card"
-  [card]: https://goreportcard.com/report/github.com/theory/jsontree
-    "🗃️ Report Card"
   [🛠️ Build Status]: https://github.com/theory/jsontree/actions/workflows/ci.yml/badge.svg
     "🛠️ Build Status"
   [ci]: https://github.com/theory/jsontree/actions/workflows/ci.yml
@@ -516,6 +519,9 @@ Copyright © 2024-2026 David E. Wheeler
   [📊 Coverage]: https://codecov.io/gh/theory/jsontree/graph/badge.svg?token=TjLPa2bF5s
     "📊 Code Coverage"
   [cov]: https://codecov.io/gh/theory/jsontree "📊 Code Coverage"
+  [❤️ No LLM]: https://img.shields.io/badge/human-❤%EF%B8%8F_No_LLM_%2f_No_AI-blue.svg
+    "❤️ Strict No LLM/No AI Policy"
+  [llm]: #strict-no-llmno-ai-policy "❤️ Strict No LLM/No AI Policy"
   [RFC 9535 JSONPath]: https://www.rfc-editor.org/rfc/rfc9535.html
     "RFC 9535 JSONPath: Query Expressions for JSON"
   [Playground]: https://theory.github.io/jsontree/ "Go JSONTree Playground"

@@ -7,6 +7,20 @@ All notable changes to this project will be documented in this file. It uses the
   [Semantic Versioning]: https://semver.org/spec/v2.0.0.html
     "Semantic Versioning 2.0.0"
 
+## [v0.2.4] — 2026-13-15
+
+### ⬆️ Dependency Updates
+
+*   Upgraded github.com/theory/jsonpath to v0.20.0.
+
+### 📚 Documentation
+
+*   Replaced the retired "Report Card" badge with a "❤️ No LLM" badge in the
+    README, linking to the Strict No LLM/No AI Policy.
+*   Made some minor copy edits to the README.
+
+  [v0.2.4]: https://github.com/theory/jsontree/compare/v0.2.3...v0.2.4
+
 ## [v0.2.3] — 2026-11-08
 
 ### ⬆️ Dependency Updates
